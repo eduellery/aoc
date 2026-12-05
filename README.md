@@ -16,7 +16,7 @@ My Advent of Code journey so far...
 | [2022](https://adventofcode.com/2022) | [eduellery/aoc-2022](https://github.com/eduellery/aoc-2022) | Typescript | No (08)   |
 | [2023](https://adventofcode.com/2023) | [eduellery/aoc-2023](https://github.com/eduellery/aoc-2023) | Swift      | No (06)   |
 | [2024](https://adventofcode.com/2024) | [eduellery/aoc-2024](https://github.com/eduellery/aoc-2024) | Go         | No (22)   |
-| [2025](https://adventofcode.com/2025) | [eduellery/aoc-2025](https://github.com/eduellery/aoc-2025) | Java       | No (06)   |
+| [2025](https://adventofcode.com/2025) | [eduellery/aoc-2025](https://github.com/eduellery/aoc-2025) | Java 25    | No (06)   |
 | [2026](https://adventofcode.com/2026) | [eduellery/aoc-2026](https://github.com/eduellery/aoc-2026) | Lua        | Ongoing   |
 
 * to be refactored
@@ -33,14 +33,16 @@ My Advent of Code journey so far...
 
 ## Languages I want to try out
 
-- Zig
+- Zig (2027)
+- Pascal (2028) - 30 years since I learned it as my first programming language (CS101)
+- 2029 is open...
+- Rust (2030) - The year I finally do it in Rust (besides everybody codes)
+- Labview (2031) - 30 years since I used it for the first time in my first official job
 
 ## Languages I'm not sure I want to try out
 
 - Elixir
 - OCaml
-- Pascal
-- Labview
 
 ## My stars
 
