@@ -16,20 +16,19 @@ My Advent of Code journey so far...
 | [2022](https://adventofcode.com/2022) | [eduellery/aoc-2022](https://github.com/eduellery/aoc-2022) | Typescript | No (08)   |
 | [2023](https://adventofcode.com/2023) | [eduellery/aoc-2023](https://github.com/eduellery/aoc-2023) | Swift      | No (06)   |
 | [2024](https://adventofcode.com/2024) | [eduellery/aoc-2024](https://github.com/eduellery/aoc-2024) | Go         | No (22)   |
-| [2025](https://adventofcode.com/2025) | [eduellery/aoc-2025](https://github.com/eduellery/aoc-2025) | Java       | Ongoing   |
+| [2025](https://adventofcode.com/2025) | [eduellery/aoc-2025](https://github.com/eduellery/aoc-2025) | Java       | No (05)   |
+| [2026](https://adventofcode.com/2026) | [eduellery/aoc-2025](https://github.com/eduellery/aoc-2026) | Lua        | Ongoing   |
 
 * to be refactored
 
 ## Languages I want to try out
 
 - Zig
-- Lua
 
 ## Languages I'm not sure I want to try out
 
 - Elixir
 - OCaml
-- Ruby
 - Pascal
 - Labview
 
