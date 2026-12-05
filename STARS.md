@@ -246,3 +246,6 @@
 | [Day 5](https://adventofcode.com/2025/day/5) | 🐍 | 🐍 |
 | [Day 6](https://adventofcode.com/2025/day/6) | 🐍 | 🐍 |
 <!--- advent_readme_stars 2025 table --->
+
+<!--- advent_readme_stars 2026 table --->
+<!--- advent_readme_stars 2026 table --->
