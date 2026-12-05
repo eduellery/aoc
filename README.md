@@ -16,10 +16,20 @@ My Advent of Code journey so far...
 | [2022](https://adventofcode.com/2022) | [eduellery/aoc-2022](https://github.com/eduellery/aoc-2022) | Typescript | No (08)   |
 | [2023](https://adventofcode.com/2023) | [eduellery/aoc-2023](https://github.com/eduellery/aoc-2023) | Swift      | No (06)   |
 | [2024](https://adventofcode.com/2024) | [eduellery/aoc-2024](https://github.com/eduellery/aoc-2024) | Go         | No (22)   |
-| [2025](https://adventofcode.com/2025) | [eduellery/aoc-2025](https://github.com/eduellery/aoc-2025) | Java       | No (05)   |
+| [2025](https://adventofcode.com/2025) | [eduellery/aoc-2025](https://github.com/eduellery/aoc-2025) | Java       | No (06)   |
 | [2026](https://adventofcode.com/2026) | [eduellery/aoc-2025](https://github.com/eduellery/aoc-2026) | Lua        | Ongoing   |
 
 * to be refactored
+
+- [ ] Finish 2026 - 25%
+- [ ] Finish 2025 - 50%
+- [ ] Refactor Julia (2020)
+- [ ] Refactor Kotlin (2021)
+- [ ] Finish 2018 - 64%
+- [ ] Finish 2019 - 20%
+- [ ] Finish 2022 - 16%
+- [ ] Finish 2023 - 12%
+- [ ] Finish 2024 - 44%
 
 ## Languages I want to try out
 
@@ -34,6 +44,6 @@ My Advent of Code journey so far...
 
 ## My stars
 
-⭐ Total stars: 328 (of 600)
+⭐ Total stars: 346 (of 548) - 63%
 
 You can find my stars [here](STARS.md)
