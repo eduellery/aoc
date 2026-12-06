@@ -2,6 +2,17 @@
 
 My Advent of Code journey so far...
 
+## Where are the submodules?
+
+*2026-12-06*: Git 3.0 is planned to default to SHA-256 for new repositories. Why? It is an [old story by now, the SHAttered attack](https://security.googleblog.com/2017/02/announcing-first-sha1-collision.html)... For now (2.x), Git still defaults to SHA-1. In preparation, [GitHub changed new repository creation to SHA-256](https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/), unless specified otherwise.
+
+Inadvertently, I created the repository for [AoC 2026](https://adventofcode.com/2026) as a SHA-256 one. Trying to add it as a submodule here failed due to the lack of interoperability between different hash algorithms. I had two choices:
+
+1. Keep `aoc` on SHA-1, dooming all future repositories to SHA-1. I would also need to recreate `aoc-2026`, but that is a minor concern as it is brand new and has little history.
+2. Convert `aoc` to SHA-256 via fast-export/fast-import. But that would also mean converting all 11 repositories from 2015 to 2025, which I'm not willing to do.
+
+Overall, I have a gut feeling that breaking submodule interoperability between hash algorithms is a bad decision, but I suppose there are strong reasons for it that I'm simply unaware of.
+
 ## My repos
 
 | Year                                  | Repository                                                  | Language   | Finished? |
